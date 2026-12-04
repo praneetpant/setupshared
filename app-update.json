@@ -1,8 +1,8 @@
 {
-  "version": "2.0.0.1",
+  "version": "2.0.0.2",
   "packageType": "installer",
-  "installerUrl": "https://raw.githubusercontent.com/praneetpant/setupshared/main/downloads/update-bootstrap-v2.0.0-ota1.exe",
-  "sha256": "a16957a2829dacdd4e3f37beb2f1ef5efdabecc80af837e619f9304ce8da222a",
+  "installerUrl": "https://raw.githubusercontent.com/praneetpant/setupshared/main/downloads/update-bootstrap-v2.0.0-ota2.exe",
+  "sha256": "bb0014c08fc3c76a09376451e7bbcb1bb9a84b2dc6d69bedb4f30d0841301693",
   "required": false,
-  "notes": "Mercury Survey Programming V2.0.0: installer removes existing V1 and V2 installations before installing V2 while preserving user settings. OTA package marker 2.0.0.1 avoids stale locked temp downloads."
+  "notes": "Mercury Survey Programming V2.0.0: installer removes existing V1 and V2 installations before installing V2 while preserving user settings. OTA package marker 2.0.0.2 uses a cmd-based launcher and avoids temp PowerShell scripts."
 }
