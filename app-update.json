@@ -1,8 +1,8 @@
 {
-  "version": "2.0.1.0",
+  "version": "2.0.2.0",
   "packageType": "installer",
-  "installerUrl": "https://raw.githubusercontent.com/praneetpant/setupshared/main/downloads/update-bootstrap-v2.0.1.exe",
-  "sha256": "802546d8b50bccb82743cae1fd31f94b0618820b0826b958d87485c3e52a5780",
+  "installerUrl": "https://raw.githubusercontent.com/praneetpant/setupshared/main/downloads/update-bootstrap-v2.0.2.exe",
+  "sha256": "07f109bca8ee5f08207a71fc0c42828487d80d7e0cde88df2587cc25c74954c4",
   "required": false,
-  "notes": "Mercury Survey Programming V2.0.1: installer now removes older V1 installations during OTA setup while keeping user settings."
+  "notes": "Mercury Survey Programming V2.0.2: installer uses a dedicated cleanup step to remove older V1 installations before installing V2."
 }
