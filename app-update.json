@@ -1,7 +1,7 @@
 {
   "version": "2.0.0.0",
   "packageType": "installer",
-  "installerUrl": "https://github.com/praneetpant/MercurySurveyTemplates/releases/download/v2.0.0/setup-v2.0.0.exe",
+  "installerUrl": "https://github.com/praneetpant/setupshared/releases/download/v2.0.0/setup-v2.0.0.exe",
   "sha256": "6d1950a470fd0023c7a211844da35a74ea3e8bfb6856a83aeaf501bb65d79cfe",
   "required": false,
   "notes": "Mercury Survey Programming V2 clean rebuild with server-synced templates, mandatory unique display names, upload fixes, weekly update tracking, and V1-to-V2 migration support."
