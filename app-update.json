@@ -1,8 +1,8 @@
 {
-  "version": "2.0.2",
+  "version": "2.1.1",
   "packageType": "installer",
-  "installerUrl": "https://raw.githubusercontent.com/praneetpant/setupshared/main/downloads/update-bootstrap-v2.0.2.exe",
-  "sha256": "07f109bca8ee5f08207a71fc0c42828487d80d7e0cde88df2587cc25c74954c4",
+  "installerUrl": "https://github.com/praneetpant/setupshared/releases/download/v2.1.1/setup-v2.1.1.exe",
+  "sha256": "576f1161eba8ea056cbcf6a9c467886cf765bc668e22b43904ac2a56eca15cdd",
   "required": false,
-  "notes": "Mercury Survey Programming V2 update package. Uses the V2 bootstrapper to download and launch the current installer directly."
+  "notes": "Mercury Survey Programming V2.1.1: fixes private shared configuration sync so saved GitHub tokens are used before anonymous reads, restoring display names from server repositories.json."
 }
