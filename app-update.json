@@ -1,8 +1,8 @@
 {
-  "version": "2.1.1",
+  "version": "2.1.2",
   "packageType": "installer",
-  "installerUrl": "https://github.com/praneetpant/setupshared/releases/download/v2.1.1/setup-v2.1.1.exe",
-  "sha256": "576f1161eba8ea056cbcf6a9c467886cf765bc668e22b43904ac2a56eca15cdd",
+  "installerUrl": "https://github.com/praneetpant/setupshared/releases/download/v2.1.2/setup-v2.1.2.exe",
+  "sha256": "6ba42f91ae7e0527681b782a73593b844d8b47a19e30b3d28d9e8f84a9e9aebe",
   "required": false,
-  "notes": "Mercury Survey Programming V2.1.1: fixes private shared configuration sync so saved GitHub tokens are used before anonymous reads, restoring display names from server repositories.json."
+  "notes": "Mercury Survey Programming V2.1.2: fixes Manage Templates cleared-form Show checkbox so hidden templates do not appear to become visible after save/sync."
 }
