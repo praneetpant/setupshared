@@ -1,8 +1,8 @@
 {
-  "version": "2.0.3",
+  "version": "2.1.3",
   "packageType": "installer",
-  "installerUrl": "https://github.com/praneetpant/setupshared/releases/download/v2.0.3/setup-v2.0.3.exe",
-  "sha256": "7ee352660dad63e3d7c56454365ac190d2b1588ea8b7bf76640702e28a17ea0b",
+  "installerUrl": "https://github.com/praneetpant/setupshared/releases/download/v2.1.3/setup-v2.1.3.exe",
+  "sha256": "2efd2b4e7cc551bddd3c38a0f6df303c51e44c4f9b06d64ace7440901132705a",
   "required": false,
   "notes": "Adds super-user User Activity tab with last successful login time, app version, machine, and Dimensions server tracking."
 }
